@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Profe Kari Bastos | Clases personalizadas</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <script src="https://kit.fontawesome.com/35fe31f397.js" crossorigin="anonymous"></script>
+</head>
+
+<body>
+
+    <header class="hero">
+        <div class="hero-content">
+
+            <div class="profile-wrapper">
+                <img src="perfil.jpg" alt="Kari Bastos" class="profile-img">
+            </div>
+
+            <h1>Kari Bastos</h1>
+            <p>Clases personalizadas que garantizan resultados académicos reales</p>
+            <a href="#reserva" class="btn-primary">
+                <i class="fa-solid fa-calculator"></i> Calcular precio
+            </a>
+        </div>
+    </header>
+
+    <section class="services">
+        <h2>Servicios académicos</h2>
+
+        <div class="cards">
+            <div class="card">
+                <h3>Clases individuales</h3>
+                <p>Enfoque 100% personalizado según el nivel del estudiante.</p>
+            </div>
+
+            <div class="card">
+                <h3>Preparación de exámenes</h3>
+                <p>Refuerzo intensivo para parciales, finales y pruebas de ingreso.</p>
+            </div>
+
+            <div class="card">
+                <h3>Seguimiento semanal</h3>
+                <p>Plan académico estructurado con objetivos medibles.</p>
+            </div>
+
+            <div class="card">
+                <h3>Clases online</h3>
+                <p>Sesiones virtuales con herramientas interactivas.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="reserva" class="booking">
+        <h2>Reserva tu Clase</h2>
+
+        <div class="booking-card">
+
+            <label>Moneda</label>
+            <select id="moneda">
+                <option value="COP">Pesos Colombianos (COP)</option>
+                <option value="USD">Dólares (USD)</option>
+            </select>
+
+            <label>Precio por hora</label>
+            <input type="number" id="precioHora" value="25000">
+
+            <label>Cantidad de horas</label>
+            <input type="number" id="horas" value="1">
+
+            <label>Nombre</label>
+            <input type="text" id="nombre" placeholder="Tu nombre">
+
+            <label>Número de contacto</label>
+            <input type="text" id="telefono" placeholder="Tu número">
+
+            <button onclick="enviarReserva()"> <i style="margin-right: 10px;" class="fa-brands fa-whatsapp"></i> Enviar
+                reserva por WhatsApp</button>
+
+            <h3>Total estimado: <span id="total">0</span> <span id="simbolo">COP</span></h3>
+
+        </div>
+    </section>
+
+    <footer>
+        © 2026 Kari Bastos - Profesor particular
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
